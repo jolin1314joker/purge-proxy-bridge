@@ -327,6 +327,18 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRlY2VwdGljb24iPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdhM2ZkMCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDYgMjkgMTF2OWMwIDUtNC42IDguNi0xMSAxMC02LjQtMS40LTExLTUtMTEtMTB2LTl6IiAvPgogICAgPHBhdGggZD0iTTEyLjUgMTZoNC41TTE5IDE2aDQuNSIgLz4KICAgIDxwYXRoIGQ9Ik0xNCAyMi41IDE4IDI0bDQtMS41IiAvPgogIDwvZz4KPC9zdmc+Cg==",
       "versions": [
         {
+          "version": "0.3.0",
+          "publishTimestamp": 1796486705,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jolin1314joker/dsh-decepticon",
+            "commit": "ef36095c9775682e404af76a735483b019aca8ae"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        },
+        {
           "version": "0.2.5",
           "publishTimestamp": 1796484212,
           "source": {
