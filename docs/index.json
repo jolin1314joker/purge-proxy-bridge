@@ -308,6 +308,37 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-decepticon",
+      "title": {
+        "en": "Decepticon Red-Team Agents",
+        "zh": "Decepticon 红队智能体"
+      },
+      "description": {
+        "en": "Autonomous red-team agents for DeepSeek Harness: provisions the upstream Decepticon stack from PyPI, then bridges its 21 engagement, transcript and SARIF tools into the session as mcp__decepticon__*.",
+        "zh": "把 Decepticon 自主红队栈接进 DeepSeek Harness：从 PyPI 自举运行环境，再把 21 个行动、转录与 SARIF 工具注册为 mcp__decepticon__*。"
+      },
+      "author": "jolin1314joker",
+      "homepage": "https://github.com/jolin1314joker/dsh-decepticon#readme",
+      "repository": {
+        "url": "https://github.com/jolin1314joker/dsh-decepticon"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRlY2VwdGljb24iPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdhM2ZkMCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDYgMjkgMTF2OWMwIDUtNC42IDguNi0xMSAxMC02LjQtMS40LTExLTUtMTEtMTB2LTl6IiAvPgogICAgPHBhdGggZD0iTTEyLjUgMTZoNC41TTE5IDE2aDQuNSIgLz4KICAgIDxwYXRoIGQ9Ik0xNCAyMi41IDE4IDI0bDQtMS41IiAvPgogIDwvZz4KPC9zdmc+Cg==",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1796480948,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jolin1314joker/dsh-decepticon",
+            "commit": "2f32eee83bed906618ef15a2f760505c92b2edb2"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
     }
   ]
 }
