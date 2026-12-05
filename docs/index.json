@@ -332,7 +332,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/jolin1314joker/dsh-decepticon",
-            "commit": "2f32eee83bed906618ef15a2f760505c92b2edb2"
+            "commit": "942307f7f03d992d45fa394e2e3bae270dbaf2c2"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0"
